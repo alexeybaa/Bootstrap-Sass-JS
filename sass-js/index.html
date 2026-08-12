@@ -1,75 +1,160 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="css/styles.css">
-    <title>Bootstrap Sass &amp; JS</title>
-  </head>
-  <body>
-    <div class="container py-4 px-3 mx-auto">
 
-      <header class="d-flex justify-content-between align-items-md-center pb-3 mb-5 border-bottom">
-        <h1 class="h4">
-          <a href="/" class="d-flex align-items-center text-dark text-decoration-none">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-bootstrap-fill d-inline-block me-2" viewBox="0 0 16 16">
-              <path d="M6.375 7.125V4.658h1.78c.973 0 1.542.457 1.542 1.237 0 .802-.604 1.23-1.764 1.23H6.375zm0 3.762h1.898c1.184 0 1.81-.48 1.81-1.377 0-.885-.65-1.348-1.886-1.348H6.375v2.725z"/>
-              <path d="M4.002 0a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V4a4 4 0 0 0-4-4h-8zm1.06 12V3.545h3.399c1.587 0 2.543.809 2.543 2.11 0 .884-.65 1.675-1.483 1.816v.1c1.143.117 1.904.931 1.904 2.033 0 1.488-1.084 2.396-2.888 2.396H5.062z"/>
-            </svg>
-            <span>Sass &amp; JS</span>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Bootstrap Sass &amp; JS</title>
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/14273d579a.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+</head>
+
+<body>
+  <header>
+    <nav class="bg-light">
+      <div class="container">
+        <div class="bg-secondary py-4 w-100">
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row gy-4 gy-md-0">
+          <div class="col-12 col-md-6">
+            <h1 class="fw-bold">I'm John Doe, Web Developer and Designer</h1>
+            <h2 class="fw-light">Welcome to my creative universe</h2>
+            <button class="btn btn-primary">My web skills</button>
+          </div>
+          <div class="col-12 col-md-6">
+            <img src="./img/portrait.jpg" alt="John Doe" width="100%">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light">
+      <div class="container">
+        <h2>My skills</h2>
+        <h3>Web development and design</h3>
+
+        <!-- Development -->
+        <div class="row mt-5">
+          <div class="col-7">
+            <div class="bg-secondary h-100 w-100">
+            </div>
+          </div>
+          <div class="offset-1 col-4">
+            <img src="./img/code.jpg" alt="screen showing php code" width="100%">
+          </div>
+        </div>
+
+        <!-- Design -->
+        <div class="row mt-5">
+          <div class="col-4">
+            <img src="./img/design.jpg" alt="screen showing designs" width="100%">
+          </div>
+          <div class="offset-1 col-7">
+            <div class="bg-secondary h-100 w-100">
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <h2>My portfolio</h2>
+        <h3>Personal and professional projects</h3>
+        <div class="row gy-4 mt-4">
+          <div class="col-3">
+            <div class="bg-secondary h-100 w-100 py-5">
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="bg-secondary h-100 w-100 py-5">
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="bg-secondary h-100 w-100 py-5">
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="bg-secondary h-100 w-100 py-5">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light">
+      <div class="container">
+        <h2>Have a web design project in mind?</h2>
+        <h3>Let's discuss it over a coffee!</h3>
+
+        <div class="row mt-5">
+          <div class="col-5">
+            <img src="./img/grab-a-coffee.jpg" alt="Image of a cup of coffee" width="100%">
+          </div>
+          <div class="offset-1 col-6">
+            <div class="bg-secondary h-100 w-100">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-top">
+    <div class="container py-5">
+      <div class="row gy-4 align-items-center">
+        <div class="col-12 col-md-4">
+          <a class="navbar-brand text-dark text-uppercase fw-bold" href="#">
+            <span class="bg-primary bg-gradient p-1 rounded-3 text-light">John</span> Doe
           </a>
-        </h1>
-        <a href="https://github.com/twbs/examples/tree/main/sass-js/" target="_blank" rel="noopener">View on GitHub</a>
-      </header>
-
-      <h1>Get started with Bootstrap</h1>
-      <div class="col-lg-8 px-0">
-        <p class="fs-4">You've successfully loaded up a Bootstrap example! It's loaded up with <a href="https://getbootstrap.com/">Bootstrap 5</a> and tooling for compiling our Sass and JavaScript to your needs.</p>
-        <p>If this button appears blue and the link appears purple, you've done it!</p>
-      </div>
-
-      <button type="button" class="btn btn-primary me-3" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample">Toggle offcanvas</button>
-      <a id="popoverButton" class="text-success" href="#" role="button" data-bs-toggle="popover" title="Custom popover" data-bs-content="This is a Bootstrap popover.">Example popover</a>
-
-      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
-        <div class="offcanvas-header">
-          <h5 class="offcanvas-title" id="offcanvasExampleLabel">Offcanvas</h5>
-          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
-        <div class="offcanvas-body">
-          <div>
-            Some text as placeholder. In real life you can have the elements you have chosen. Like, text, images, lists, etc.
-          </div>
-          <div class="dropdown mt-3">
-            <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown">
-              Dropdown button
-            </button>
-            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-              <li><a class="dropdown-item" href="#">Action</a></li>
-              <li><a class="dropdown-item" href="#">Another action</a></li>
-              <li><a class="dropdown-item" href="#">Something else here</a></li>
-            </ul>
-          </div>
+        <div class="col-12 col-md-4 text-md-center">
+          <ul class="list-unstyled mb-0">
+            <li>
+              <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal"
+                data-bs-target="#legalNotice">Legal Notice</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4 text-md-end">
+          <ul class="list-inline mb-0">
+            <li class="list-inline-item">
+              <a href="#" class="text-decoration-none text-dark" data-bs-toggle="tooltip" title="LinkedIn">
+                <i class="fab fa-linkedin fa-2x"></i>
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#" class="text-decoration-none text-dark" data-bs-toggle="tooltip" title="Instagram">
+                <i class="fab fa-instagram-square fa-2x"></i>
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#" class="text-decoration-none text-dark" data-bs-toggle="tooltip" title="Twitter">
+                <i class="fab fa-twitter-square fa-2x"></i>
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
-
-      <hr class="col-1 my-5 mx-0">
-
-      <h2>Guides</h2>
-      <p>Read more detailed instructions and documentation on using or contributing to Bootstrap.</p>
-      <ul class="icon-list">
-        <li><a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/">Bootstrap quick start guide</a></li>
-        <li><a href="https://getbootstrap.com/docs/5.3/getting-started/webpack/">Bootstrap Webpack guide</a></li>
-        <li><a href="https://getbootstrap.com/docs/5.3/getting-started/parcel/">Bootstrap Parcel guide</a></li>
-        <li><a href="https://getbootstrap.com/docs/5.3/getting-started/vite/">Bootstrap Vite guide</a></li>
-        <li><a href="https://getbootstrap.com/docs/5.3/getting-started/contribute/">Contributing to Bootstrap</a></li>
-      </ul>
-
-      <hr class="mt-5 mb-4">
-
-      <p class="text-muted">Created and open sourced by the Bootstrap team. Licensed MIT.</p>
     </div>
+  </footer>
 
-    <script type="module" src="js/main.js"></script>
-  </body>
+
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
 </html>
